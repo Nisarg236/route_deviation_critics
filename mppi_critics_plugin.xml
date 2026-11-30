@@ -1,0 +1,5 @@
+<library path="route_deviation_critics">
+  <class type="route_deviation_critics::MPPIRouteDeviationCritic" base_class_type="mppi::critics::CriticFunction">
+    <description>Keeps sampled trajectories inside an inner and an outer band around the path.</description>
+  </class>
+</library>

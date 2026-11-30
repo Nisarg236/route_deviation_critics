@@ -1,0 +1,5 @@
+<library path="route_deviation_critics">
+  <class type="route_deviation_critics::RouteDeviationCritic" base_class_type="dwb_core::TrajectoryCritic">
+    <description>Keeps trajectories inside an inner and an outer band around the path.</description>
+  </class>
+</library>
