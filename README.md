@@ -1,5 +1,7 @@
 # route_deviation_critics
 
+![MPPI with the route deviation critic on the TurtleBot3 sim, 5x speed](docs/demo.gif)
+
 DWB and MPPI critics that keep trajectories near the global path.
 
 There are two bands around the path:
