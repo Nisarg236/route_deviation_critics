@@ -36,8 +36,6 @@ RouteDeviationCritic:
   max_route_deviation: 0.6
 ```
 
-Set the plugin name to `route_deviation_critics::MPPIRouteDeviationCritic`.
-
 ## Visualization
 
 Both bands are published as a MarkerArray on `<controller>/<critic>/route_deviation`, e.g. `/FollowPath/primary_controller/RouteDeviation/route_deviation`. The inner band is green and the outer band is red. Disable it with `publish_markers: false`.

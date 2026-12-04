@@ -1,6 +1,7 @@
 #include "route_deviation_critics/mppi_route_deviation_critic.hpp"
 #include "geometry_msgs/msg/point.hpp"
 
+#include <algorithm>
 #include <cmath>
 #include <vector>
 
@@ -25,8 +26,9 @@ void MPPIRouteDeviationCritic::initialize()
   if (publish_markers_)
   {
     auto node = parent_.lock();
-    markers_pub_ = node->create_publisher<visualization_msgs::msg::MarkerArray>(parent_name_ + "/" + name_ +
-                                                                                "/route_deviation");
+    std::string topic = name_;
+    std::replace(topic.begin(), topic.end(), '.', '/');
+    markers_pub_ = node->create_publisher<visualization_msgs::msg::MarkerArray>(topic + "/route_deviation");
     // MPPI has no critic lifecycle, so the publisher is active from the start.
     markers_pub_->on_activate();
   }
